@@ -24,6 +24,7 @@
     "db:prod:migrate:status": "./scripts/db-prod.sh migrate status",
     "db:prod:migrate:resolve": "./scripts/db-prod.sh migrate resolve",
     "db:prod:migrate:diff": "./scripts/db-prod.sh migrate diff",
+    "test": "turbo run test",
     "generate": "turbo run generate"
   },
   "prisma": {
